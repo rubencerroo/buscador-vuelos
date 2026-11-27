@@ -1,0 +1,9 @@
+__pycache__/
+.claude/
+*.xlsx
+*.pkl
+res.json
+ultima_busqueda*.json
+escanear.py
+_GITHUB_ESTADO.md
+*.tsbuildinfo
