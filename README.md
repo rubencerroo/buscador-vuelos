@@ -4,6 +4,8 @@ Busca la combinación de vuelos más barata entre varios aeropuertos y un rango 
 
 **En vivo:** https://buscador-vuelos.pages.dev
 
+![Captura](docs/captura.png)
+
 ## Qué hace
 
 - **Varios orígenes y destinos a la vez**, con opción de añadir aeropuertos cercanos dentro de un radio en km.
